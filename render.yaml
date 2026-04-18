@@ -1,6 +1,6 @@
 services:
   - type: web
     name: m-msngr-in
-    env: static
+    env: node
     buildCommand: ""
-    staticPublishPath: .
+    startCommand: npm start
