@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: m-msngr-in
+    env: node
+    buildCommand: ""
+    startCommand: npm start
